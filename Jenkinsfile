@@ -368,8 +368,8 @@ pipeline {
                                 script{
                                     parallel(
                                         failFast: false,
-                                        'Produce_Ref': stage('Produce_Ref'){
-                                            steps {
+                                        'Produce_Ref': {
+                                            stage('Produce_Ref'){
                                                 sh '''#!/usr/bin/env bash
                                                 {
                                                 set +x
@@ -403,8 +403,8 @@ pipeline {
                                                 '''
                                             }
                                         },
-                                        'Produce_Test':stage('Produce_Test'){
-                                            steps {
+                                        'Produce_Test': {
+                                            stage('Produce_Test'){
                                                 sh '''#!/usr/bin/env bash
                                                 {
                                                 set +x
