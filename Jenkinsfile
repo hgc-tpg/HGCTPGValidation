@@ -402,7 +402,7 @@ pipeline {
                                                 } >> log_Jenkins 2> >(tee -a log_Jenkins 1>&2)
                                                 '''
                                             }
-                                        }
+                                        },
                                         'Produce_Test':stage('Produce_Test'){
                                             steps {
                                                 sh '''#!/usr/bin/env bash
