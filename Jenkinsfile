@@ -471,8 +471,8 @@ pipeline {
                                             }
                                         },
                                         'Produce_Test': {
-                                            stage('5 - Produce_Test'){
-                                                checked('Produce_Test', '''
+                                            stage('Produce_Test'){
+                                                checked('5 - Produce_Test', '''
                                                     #!/usr/bin/env bash
                                                     {
                                                     set +x
