@@ -4,7 +4,7 @@ def checked(String name, String script) {
     // that is not a letter or digit (spaces, dashes, ...) for _
     // logFile the stdout and stderrs
     def logFile = "${base}.log"
-    // Script
+    // Build the script file name
     def scriptFile = "${base}.sh"
     // rc will hold the exit code 
     def rc = -1
