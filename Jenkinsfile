@@ -410,7 +410,7 @@ pipeline {
                     stages{
                         stage('Install Ref Release'){
                             steps {
-                                checked('3 - Compare_with_CMSSW_Ref_Release', '''
+                                checked('3 - Install Ref Release', '''
                                     #!/usr/bin/env bash
                                     {
                                     set +x
