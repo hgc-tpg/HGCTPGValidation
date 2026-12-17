@@ -404,13 +404,13 @@ pipeline {
                 '''.stripIndent().trim())
             }
         }
-        stage('Parallel tasks'){
+        stage('Parallel_tasks'){
             parallel{
                 stage('Compare_with_CMSSW_Ref_Release'){
                     stages{
-                        stage('Install Ref Release'){
+                        stage('Install_CMSSW_Ref_Release'){
                             steps {
-                                checked('3 - Install Ref Release', '''
+                                checked('3 - Install_CMSSW_Ref_Release', '''
                                     #!/usr/bin/env bash
                                     {
                                     set +x
@@ -430,7 +430,7 @@ pipeline {
                                 '''.stripIndent().trim())
                             }
                         }
-                        stage('Data Production'){
+                        stage('Data_Production'){
                             steps{
                                 script{
                                     parallel(
